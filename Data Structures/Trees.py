@@ -1,3 +1,13 @@
+"""
+Binary search tree
+
+A tree where each node's left subtree holds smaller values and its right subtree holds
+values greater than or equal to it. tree() returns the whole tree as nested dictionaries.
+
+Time:  insert O(log n) average, O(n) worst (values arriving in sorted order make a chain)
+Space: O(n)  one node per value
+"""
+
 class Node:
 
     def __init__(self, value):
@@ -36,22 +46,3 @@ tree_1.add_node(4)
 tree_1.add_node(10)
 tree_1.add_node(100)
 print(tree_1.tree())
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

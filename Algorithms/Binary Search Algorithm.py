@@ -1,3 +1,13 @@
+"""
+Binary search
+
+Finds the position of a target value in a sorted array. Each step compares the target
+with the middle element and discards the half that cannot contain it.
+
+Time:  O(log n)  the search range halves on every step
+Space: O(1)      only a few index variables
+"""
+
 def BinarySearch(array, num):
 
     i = 0
@@ -29,19 +39,3 @@ for i in range(10000000):
 #print(int_array)
 int_search = BinarySearch(int_array, -6)
 print(f"The element was found in position {int_search}")
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

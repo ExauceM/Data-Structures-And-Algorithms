@@ -1,3 +1,13 @@
+"""
+Merge sort
+
+Divide and conquer: split the array in half, sort each half recursively, then merge
+the two sorted halves into one sorted array.
+
+Time:  O(n log n)  log n levels of splitting, O(n) merging work per level
+Space: O(n)        the merged arrays are new lists
+"""
+
 def merge_sort(array):
 
     if len(array) <= 1:
@@ -30,26 +40,5 @@ def merge(array1, array2):
     return sorted_array
 
 int_array = [100, 3, 12, 43, 55, 132, 43, 2, 1, 44, 23, 87, 65]
-squared_array = [x**2 for x in int_array]
-filter_array = [x for x in int_array if x>100]
 
 print(merge_sort(int_array))
-print(squared_array)
-print(filter_array)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

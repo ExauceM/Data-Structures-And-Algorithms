@@ -1,16 +1,24 @@
-from operator import indexOf
+"""
+LeetCode 2974: Minimum Number Game
+
+Simulates the game: each round Alice and Bob each remove the smallest number, then Bob
+appends his first and Alice hers. https://leetcode.com/problems/minimum-number-game/
+
+Time:  O(n^2)  min() and remove() each scan the list, n/2 rounds
+Space: O(n)    the result list
+"""
 
 def array_checker(array_obj):
     """This function checks whether the num array meets the necessary conditions for the game."""
 
     # Check For Length:
-    if not len(array_obj)>= 2 and len(array_obj) <= 100:
+    if not (2 <= len(array_obj) <= 100):
         print("The num array does not meet the requirements for the game.\nThe length needs to be between 2 and 100!")
         return []
 
     # Check The Actual Numbers:
     for p in array_obj:
-        if not (2 <= p <= 100):
+        if not (1 <= p <= 100):
             print("One of the elements in your array is beyond the [1, 100] bounds.")
             return []
 
@@ -45,14 +53,3 @@ if len(arr) > 0:
     # Checking Code Ran Properly:
     print(f"Num Should be empty, here is what is in num: {num}")
     print(f"Arr should now be full, here is what is in arr: {arr}")
-
-
-
-
-
-
-
-
-
-
-
