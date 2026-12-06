@@ -20,7 +20,7 @@ def InterpolationSearch(array, num):
     return -1
 
 int_array = []
-for i in range(100000000001):
+for i in range(10000):
     int_array.insert(i, i)
     i += 1
 

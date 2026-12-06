@@ -20,7 +20,7 @@ class Node:
                 self.left_node = Node(value)
 
             else:
-                self.left_node.add_node()
+                self.left_node.add_node(value)
 
     def tree(self):
         tree_dict = {

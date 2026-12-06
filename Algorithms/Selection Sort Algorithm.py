@@ -1,19 +1,30 @@
-def BubbleSort(array):
+from openpyxl.worksheet.views import Selection
 
-    for i in range(len(array)):
 
-        for j in range(len(array) - i - 1):
-            if array[j] > array[j+1]:
-                temp = array[j]
-                array[j] = array[j+1]
-                array[j+1] = temp
+def SelectionSortAlgo(array):
+
+    for i in range(len(array) - 1):
+        min = i
+        for j in range(i + 1, len(array)):
+            if array[min] > array[j]:
+                min = j
+                j += 1
+        temp = array[i]
+        array[i] = array[min]
+        array[min] = temp
+        i += 1
 
     return array
 
+int_array = [9, 7, 2, 6, 4, 8, 5, 3, 1]
 
-int_array = [9,8,3,5,1,6,2,4,7]
-sortedArray = BubbleSort(int_array)
+sortedArray = SelectionSortAlgo(int_array)
 print(sortedArray)
+
+
+
+
+
 
 
 
